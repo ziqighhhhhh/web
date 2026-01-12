@@ -1,0 +1,109 @@
+{
+  "target": "gastric_residue",
+  "feature_cols": [
+    "gender",
+    "age",
+    "vent_days",
+    "nutrient_type",
+    "prokinetic",
+    "time_point",
+    "feeding_rate",
+    "sedation_score"
+  ],
+  "cat_cols": [
+    "gender",
+    "vent_days",
+    "nutrient_type",
+    "prokinetic"
+  ],
+  "num_cols": [
+    "age",
+    "time_point",
+    "feeding_rate",
+    "sedation_score"
+  ],
+  "feature_space": [
+    "age",
+    "time_point",
+    "feeding_rate",
+    "sedation_score",
+    "gender_1",
+    "vent_days_2",
+    "vent_days_3",
+    "vent_days_4",
+    "vent_days_5",
+    "vent_days_6",
+    "vent_days_7",
+    "vent_days_8",
+    "vent_days_9",
+    "nutrient_type_瑞代",
+    "nutrient_type_瑞先",
+    "nutrient_type_瑞易西",
+    "nutrient_type_瑞能",
+    "nutrient_type_百普力",
+    "nutrient_type_能全力",
+    "prokinetic_右美托咪啶",
+    "prokinetic_右美托咪啶+丙泊酚",
+    "prokinetic_咪达唑仑",
+    "prokinetic_环泊酚",
+    "prokinetic_瑞马唑仑",
+    "prokinetic_瑞马唑仑+环泊酚"
+  ],
+  "cat_choices": {
+    "gender": [
+      "0",
+      "1"
+    ],
+    "vent_days": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "nutrient_type": [
+      "康全力",
+      "瑞代",
+      "瑞先",
+      "瑞易西",
+      "瑞能",
+      "百普力",
+      "能全力"
+    ],
+    "prokinetic": [
+      "丙泊酚",
+      "右美托咪啶",
+      "右美托咪啶+丙泊酚",
+      "咪达唑仑",
+      "环泊酚",
+      "瑞马唑仑",
+      "瑞马唑仑+环泊酚"
+    ]
+  },
+  "num_stats": {
+    "age": {
+      "median": 72.0,
+      "p5": 36.0,
+      "p95": 90.0
+    },
+    "time_point": {
+      "median": 8.0,
+      "p5": 4.0,
+      "p95": 20.0
+    },
+    "feeding_rate": {
+      "median": 50.0,
+      "p5": 20.0,
+      "p95": 80.0
+    },
+    "sedation_score": {
+      "median": -2.0,
+      "p5": -4.0,
+      "p95": 0.0
+    }
+  }
+}
